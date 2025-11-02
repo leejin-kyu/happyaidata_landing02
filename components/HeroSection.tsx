@@ -39,9 +39,9 @@ export default function HeroSection() {
           {/* Problem Statement - 문제 제기 */}
           <div className="mb-8 max-w-3xl mx-auto animate-slide-up">
             <p className="text-lg sm:text-xl text-gray-600 mb-4 leading-relaxed">
-              <span className="text-red-600 font-bold">"기관 고유의 데이터 특성에 맞는 분석 방법을 찾기 어렵습니다."</span><br />
-              <span className="text-red-600 font-bold">"단순 기술 제공이 아닌, 연구 문제에 깊이 파고드는 파트너가 필요합니다."</span><br />
-              <span className="text-red-600 font-bold">"최적화된 AI 기술을 우리 데이터에 어떻게 적용할지 막막합니다."</span>
+              <span className="text-red-600 font-bold">&ldquo;기관 고유의 데이터 특성에 맞는 분석 방법을 찾기 어렵습니다.&rdquo;</span><br />
+              <span className="text-red-600 font-bold">&ldquo;단순 기술 제공이 아닌, 연구 문제에 깊이 파고드는 파트너가 필요합니다.&rdquo;</span><br />
+              <span className="text-red-600 font-bold">&ldquo;최적화된 AI 기술을 우리 데이터에 어떻게 적용할지 막막합니다.&rdquo;</span>
             </p>
           </div>
 
