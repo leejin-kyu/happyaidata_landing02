@@ -17,12 +17,12 @@ export default function Services() {
     },
     {
       icon: <BarChart3 className="w-12 h-12 text-purple-600" />,
-      title: '기관 연구 데이터 분석',
+      title: '맞춤형 데이터 분석',
       items: [
-        '연구기관 학술데이터 텍스트마이닝',
+        '기관 데이터 특성 맞춤 분석 설계',
         'LDA, STM, BERTopic 등 고급 분석기법',
-        'ChatGPT·LLaMA 기반 최신 AI분석',
-        '기관 맞춤형 데이터 분석 파이프라인 설계',
+        'ChatGPT·LLaMA 기반 최적화된 AI 적용',
+        '연구 문제 중심의 분석 파이프라인 구축',
       ],
       gradient: 'from-purple-500 to-pink-500',
     },
@@ -50,10 +50,11 @@ export default function Services() {
               <span className="text-sm font-semibold text-gray-700">제공 서비스</span>
             </div>
             <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
-              전문적인 <span className="gradient-text">AI 분석 서비스</span>
+              <span className="gradient-text">맞춤형 AI 분석</span> 솔루션
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              공공기관, 연구기관, 대학, 기업을 위한 맞춤형 빅데이터 분석 및 교육
+              기관 데이터 특성 분석 → 최적화된 분석 파이프라인 구축 → 연구 문제 해결<br />
+              <span className="font-semibold text-purple-600">단순 기술 제공을 넘어, 연구 문제에 깊이 파고드는 솔루션 중심 접근</span>
             </p>
           </div>
 
